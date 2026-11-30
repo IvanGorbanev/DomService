@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" Version="0.105.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Remove="output\**;publish\**;wwwroot\**;installer\ZhilkomService.exe;*.zip;README.md;appsettings*.json;DomService-Setup.iss" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Remove="Forms\*.resx" />
+    <None Remove="Forms\*.resx" />
+  </ItemGroup>
+</Project>

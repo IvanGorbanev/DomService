@@ -1,0 +1,12 @@
+.vs/
+bin/
+obj/
+output/
+publish/
+App_Data/
+wwwroot/
+Forms/
+installer/ZhilkomService.exe
+*.zip
+*.csproj.user
+appsettings*.json
